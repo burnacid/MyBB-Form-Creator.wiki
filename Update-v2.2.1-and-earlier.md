@@ -24,3 +24,20 @@ Now it's time to download the new version and upload the files. Just like a norm
 In the archive you extracted there will be a directory called ```UPLOAD```. This contains all the files needed to be uploaded to the root of your MyBB installation
 
 Upload the content of ```UPLOAD``` to your website root. Do not upload the folder upload it self only its content!
+
+## Re-install the plugin
+Due to the changes in structure a full reinstall is needed. **This will mean all the current forms will be lost if you do not export them!**
+
+1. Open your website
+2. Login to the AdminCP
+3. Go the ```Configuration```
+4. Select ```Plugins```
+5. Within the list find ```Form Creator``` behind it click on ```Uninstall```
+6. Confirm by clicking ```Yes```
+7. The plugin will at the bottom of the list between inactive plugins. Scroll down to it.
+8. Behind it click on ```Install & Activate```
+
+The plugin will now be active again but will not contain any previous forms.
+
+## Import old forms
+
