@@ -11,5 +11,19 @@ Form Creator is web-based plugin for MyBB, so to install and use it, you must ha
 ## Downloading Form Creator
 1. First download Form Creator from the official MyBB Extend page
 2. After downloading the zip file, unzip/decompress the file.
-On Windows you can either use the built in utility or an application such as 7-zip
-On *nix systems you can run ```unzip mybb-package-name.zip
+
+## Uploading Files
+In the archive you extracted earlier there will be a directory called ```UPLOAD```. This contains all the files needed to be uploaded to the root of your MyBB installation
+
+Upload the content of ```UPLOAD``` to your website root.
+Do not upload the folder upload it self only its content!
+
+# Installation
+To install the plugin simply follow the default steps of installing any MyBB plugin.
+1. Open your website
+2. Login to the AdminCP
+3. Go to ```Configuration```
+4. Select ```Plugins```
+5. Within the list of plugins you will see ```Form Creator```, click ```Install & Activate```
+
+The plugin is now active and you can start configuring forms.
