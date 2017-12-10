@@ -3,7 +3,7 @@
 * [Update v2.3.0 and later](https://github.com/burnacid/MyBB-Form-Creator/wiki/Update-v2.3.0-and-later)
 * Create your first form
 
-**Fields**
+**Fieldtypes**
 * Textbox (single line)
 * Textarea (multi line)
 * Select (single)
