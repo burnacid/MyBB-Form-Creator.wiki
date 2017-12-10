@@ -40,4 +40,16 @@ Due to the changes in structure a full reinstall is needed. **This will mean all
 The plugin will now be active again but will not contain any previous forms.
 
 ## Import old forms
+We now need to restore all the existing forms
+1. Open your website
+2. Login to the AdminCP
+3. Go the ```Configuration```
+4. Select ```Form Creator```
+5. Now pick ```Import```
+6. Paste the saved import code in the textarea
+7. Click ```Import Forms```
 
+It should prompt how many forms and fields it has imported.
+
+### Restore links
+Due to ex/importing the forms. Hard links used within the forums can be changed. Please make sure you check if links to the forms are still correct. If need be replace them with the new URL.
