@@ -21,4 +21,4 @@
 * Submit button
 
 **Advanced Features**
-* Form Outputs
+* Output Template
