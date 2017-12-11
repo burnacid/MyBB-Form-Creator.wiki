@@ -81,3 +81,30 @@ Lets now create a sample form.
 You have now created a form which doesn't contain any fields yet.
 
 ## Adding fields
+After you created a form you will be directly forwarded to the ```View Form Fields``` section where you can add fields go directly to step 6.
+If you like to add a field to an existing form please follow the following steps.
+
+1. Open your website
+2. Login to the AdminCP
+3. Go the ```Configuration```
+4. Select ```Form Creator```
+5. Click on the form name which you like to add a field to
+6. Click on ```Add field```
+
+Now you will see a selection of field types you can add. For an extended explanation of fields please view the page on each field type. For creating a sample form we are going to add a simple textbox and a submit button.
+
+7. Tick the box ```Textbox```
+8. Click on ```Create Field```
+9. Give the field a name
+10. Click on ```Create Field```
+
+You have now created a simple textbox. Next we need to add a submit button. Without it users can't submit the forum
+
+11. Click on ```Add field```
+12. Tick the box ```Submit button```
+13. Click on ```Create Field```
+14. Enter in the name which will be displayed as the text on the button
+15. Click on ```Create Field```
+
+Your sample form is now ready. In the ```View Forms``` or ```View Form Fields``` tab you will see the URL for the form.
+Click on it and test your form.
