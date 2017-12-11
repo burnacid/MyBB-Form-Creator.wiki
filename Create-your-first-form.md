@@ -64,3 +64,20 @@ This option lets you set the width of the column containing the field labels. Yo
 The field column will be the remainder of the size from ```Form table width - Label column width```
 ### Class
 For further styling using CSS stylesheets you can set a html class for the form's table.
+# Sample Form
+Lets now create a sample form.
+1. Open your website
+2. Login to the AdminCP
+3. Go the ```Configuration```
+4. Select ```Form Creator```
+5. Click on ```Create Form```
+6. Enter in the name ```Sample Form```
+7. Select ```Allow selected groups```
+8. Only select the group ```Registered```
+9. Keep the ```Status``` set to ```Yes```
+10. Set ```Post within forum``` to a forum of your choise
+11. Click ```Create Form```
+
+You have now created a form which doesn't contain any fields yet.
+
+## Adding fields
