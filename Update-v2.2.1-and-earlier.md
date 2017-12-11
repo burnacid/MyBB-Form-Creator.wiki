@@ -1,6 +1,6 @@
 To update the plugin from v2.2.1 and earlier to a higher version you will need to reinstall the plugin completely. Please check your current version so you are following the correct update procedure.
 
-If you are on v2.3.0 and higher please follow this guide.
+If you are on v2.3.0 and higher please follow [this guide](https://github.com/burnacid/MyBB-Form-Creator/wiki/Update-v2.3.0-and-later).
 
 ## Backup your forms
 Before you can start and upload the new version please create a backup of your forum and database. This is optional but highly adviced.
