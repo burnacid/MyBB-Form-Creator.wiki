@@ -40,5 +40,27 @@ This creates a new Thread within the selected forums. This might be the most use
 It's not possible to select multiple forums.
 ### Thread prefix
 If you like you can assign a thread prefix that is used when a new thread is created in a forum. This option only works when the form is processed with Post within forum.
+### Post within thread
+Instead of creating a new thread this will create a new reply to a thread. To use this enter in the threadID. Be aware that the form will stop processing if the thread has been deleted.
 ### Post as user
 In case you would like to assign a default user account to create the post/thread or private message please enter in a userID of the user you would like to mimic. You can also set this to -1 which will process the form as an unregistered user named ```Form Creator Bot```
+### Override post button
+For both ```Post within forum``` and ```Post within thread``` you can change the ```New Thread``` and ```New Reply``` to link directly to the form. This way users can't skip using the form.
+### Custom success page
+By default after submition you will be redirected to the post / thread if the user is allowed to view the post or thread that is created. If this is not the case by default the user will be redirected to the index of the forums.
+
+This setting lets you change the url a user is redirected to after a succesfull submit is done.
+### Post Signature
+This sets whether or not the user's signature is displayed for the PM/Post/Thread.
+### Post Icon
+Here you can select the icon user for the PM/Post/Thread.
+## Form Layout
+The last options lets you style the form a little.
+### Form table width
+This option lets you set the width of the table containing your form. You can either enter the width in pixels or percentage (e.g. 1000px or 75%). 
+### Label column width
+This option lets you set the width of the column containing the field labels. You can either enter the width in pixels or percentage (e.g. 1000px or 75%). 
+
+The field column will be the remainder of the size from ```Form table width - Label column width```
+### Class
+For further styling using CSS stylesheets you can set a html class for the form's table.
