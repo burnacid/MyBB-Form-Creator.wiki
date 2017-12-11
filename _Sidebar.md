@@ -3,6 +3,7 @@
 * [Update v2.3.0 and later](https://github.com/burnacid/MyBB-Form-Creator/wiki/Update-v2.3.0-and-later)
 * [Creating a form](https://github.com/burnacid/MyBB-Form-Creator/wiki/Create-a-form)
    * [Create a Sample Form](https://github.com/burnacid/MyBB-Form-Creator/wiki/Create-a-form#sample-form)
+      * [Adding Fields](https://github.com/burnacid/MyBB-Form-Creator/wiki/Create-a-form#adding-fields)
 
 **Fieldtypes**
 * Textbox (single line)
