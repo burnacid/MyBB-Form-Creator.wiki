@@ -35,3 +35,10 @@ This option will send the submitted form as a private message to the user ID's e
 This option will send a PM to all users within a usergroup. Multiple groups can be selected by holding CTRL and selecting the groups.
 
 A PM on or more groups will not show all the recipients to the users. The recipient wil only see the PM is send to himself.
+### Post within forum
+This creates a new Thread within the selected forums. This might be the most used option with most forms.
+It's not possible to select multiple forums.
+### Thread prefix
+If you like you can assign a thread prefix that is used when a new thread is created in a forum. This option only works when the form is processed with Post within forum.
+### Post as user
+In case you would like to assign a default user account to create the post/thread or private message please enter in a userID of the user you would like to mimic. You can also set this to -1 which will process the form as an unregistered user named ```Form Creator Bot```
