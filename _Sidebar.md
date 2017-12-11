@@ -2,7 +2,7 @@
 * [Update v2.2.1 and earlier](https://github.com/burnacid/MyBB-Form-Creator/wiki/Update-v2.2.1-and-earlier)
 * [Update v2.3.0 and later](https://github.com/burnacid/MyBB-Form-Creator/wiki/Update-v2.3.0-and-later)
 * Create your first form
-** [Create a Sample Form](https://github.com/burnacid/MyBB-Form-Creator/wiki/Create-your-first-form#sample-form)
+   * [Create a Sample Form](https://github.com/burnacid/MyBB-Form-Creator/wiki/Create-your-first-form#sample-form)
 
 **Fieldtypes**
 * Textbox (single line)
