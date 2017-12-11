@@ -26,3 +26,12 @@ Here you can set the amount of times a user can use the form. It is registered i
 Currently there is no easy way of editing the usage history.
 ### Status
 This enables or disables the form for use.
+
+## Process Options
+Next we need to set what actions will be taken after a form is submitted. If you don't select any process options nothing will happen.
+### Send PM to user(s)
+This option will send the submitted form as a private message to the user ID's entered here. Multiple userID's can be entered commaseperated. A PM to multiple users will not show all the recipients to the users. The recipient wil only see the PM is send to himself.
+### Send PM to Groups
+This option will send a PM to all users within a usergroup. Multiple groups can be selected by holding CTRL and selecting the groups.
+
+A PM on or more groups will not show all the recipients to the users. The recipient wil only see the PM is send to himself.
