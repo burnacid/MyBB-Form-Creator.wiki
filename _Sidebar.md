@@ -9,7 +9,7 @@
    * [Adding Fields](https://github.com/burnacid/MyBB-Form-Creator/wiki/Create-a-form#adding-fields)
 
 **Fieldtypes**
-* Textbox (single line)
+* [Textbox (single line)](https://github.com/burnacid/MyBB-Form-Creator/wiki/Textbox-(single-line))
 * Textarea (multi line)
 * Select (single)
 * Select (multiple)
